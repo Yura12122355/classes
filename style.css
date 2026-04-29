@@ -34,15 +34,38 @@ a{
   color: pink;
 }
 
- ul li:nth-child(2) a {
-  color: chartreuse;
-}
-li a:nth-child(2){
-  color: chocolate;
-}
-ul li:nth-child(4) a:hover{
-  color: red;
+ 
+ul li:nth-child(1) a:hover {
+  color: red ;
   transition: 0.5s;
-
 }
+
+ul li:nth-child(2) a:hover{
+  color: aquamarine;
+  transition: 0.5s;
+}
+
+ul  li:nth-child(3) a:hover{
+  color: blue;
+  transition: 0.5s;
+}
+
+ul li:nth-child(4)  a:hover{
+  color: chartreuse;
+  transition: 0.5s;
+}
+
+ul li:nth-child(5)  a:hover{
+  color: darkseagreen;
+  transition: 0.5s;
+}
+
+ul li:nth-child(6)  a:hover{
+  color: brown;
+  transition: 0.5s;
+}
+
+
+
+
 
