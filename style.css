@@ -14,27 +14,13 @@ li{
   list-style: none;
 }
 a{
-
+ color: white;
   text-decoration: none;
 }
-.first{
-  color: aqua;
-}
 
-.sixth{
-  color: blue;
-} 
-
- .first:hover{
-  color: red;
-  transition: 0.7s;
-} 
-
- #greencol{
-  color: pink;
-}
 
  
+
 ul li:nth-child(1) a:hover {
   color: red ;
   transition: 0.5s;
