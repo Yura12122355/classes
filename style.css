@@ -20,7 +20,25 @@ a{
 
 
  
+ul li:nth-child(1) a {
+  color: black;
+}
 
+ul li:nth-child(2) a{
+  color: blueviolet;
+}
+ 
+ul li:nth-child(3) a{
+ color: crimson;
+}
+
+ul li:nth-child(4) a{
+  color: chocolate;
+}
+
+ul li:nth-child(5) a{
+  color: darkgoldenrod;
+}
 ul li:nth-child(1) a:hover {
   color: red ;
   transition: 0.5s;
